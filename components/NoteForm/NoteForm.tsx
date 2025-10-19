@@ -1,7 +1,7 @@
 "use client";
 
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { createNote } from "@/lib/api";
+import { createNote } from "@/lib/api/clientApi";
 import { useId } from "react";
 import { NewNoteData } from "@/types/note";
 import { useRouter } from "next/navigation";

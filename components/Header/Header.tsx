@@ -1,6 +1,7 @@
 import Link from "next/link";
 import TagsMenu from "../TagsMenu/TagsMenu";
 import css from "./Header.module.css";
+import AuthNavigation from "../AuthNavigation/AuthNavigation";
 
 export default function Header() {
   const categories: string[] = ["Work", "Personal", "Meeting", "Shopping", "Todo"];
@@ -16,6 +17,8 @@ export default function Header() {
               Home
             </Link>
           </li>
+
+          <AuthNavigation />
 
           <li className={css.navigationItem}>
             <TagsMenu tags={categories} />
